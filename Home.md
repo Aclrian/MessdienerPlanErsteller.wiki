@@ -2,7 +2,7 @@
 
 ### Warnungen / Fehler bei Plan-Erstellen:
 
-**_Zu wenige Moegliche Messdiener bei: (Id)_**
+**_Zu wenige Moegliche Messdiener bei: (Messe)_**
 
 * in allen Medis geguckt, ob sie:
 
@@ -12,12 +12,12 @@
 
 und von denen, die übrig sind, gibt es zu wenige.
 
-**_Bei der Messe: (Id) herrscht Messdiener-Knappheit. Daher wird wohl (Messdiener) einspringen muessen, weil er generell kann:_**
+**_Bei der Messe: (Messe) herrscht Messdiener-Knappheit. Daher wird wohl (Messdiener) einspringen muessen, weil er generell kann:_**
 
  * Medi werden eingeteilt, die bei dieser Standardmesse eigentlich können.
 
 
-**_Bei der Messe (Id) herrscht GROssE Messdiener-Knappheit. Daher wird wohl (Messdiener) einspringen muessen._**
+**_Bei der Messe (Messe) herrscht grosse Messdiener-Knappheit. Daher wird wohl (Messdiener) einspringen muessen._**
 
  * Medis, die noch nicht in vielen Messen eingeteilt sind, werden eingeteilt. 
 
