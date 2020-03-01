@@ -1,0 +1,1 @@
+Seit Java 11 gibt es leider keinen direkten Installationsassistenten mehr: Stattdessen kann das [Java Development Kit](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) oder [alternativ ein openJDK-Installationsprogramm](https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot) verwendet werden.
