@@ -1,0 +1,1 @@
+Ein Messdiener kann zu einer Messe, wenn die die Anzahl, wie oft dieser im Monat eingeteilt ist, kleiner als die maximale Anzahl ist, dieser am vorherigen und nächsten Tag nicht eingeteilt ist und nicht über den Ferienplan ausgeteilt wurde.
