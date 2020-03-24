@@ -1,0 +1,2 @@
+### Seit Java 11 gibt es leider keinen direkten Installationsassistenten für JavaFX mehr:
+Stattdessen kann das openJDK u.a. mit [openJDK-Installationsprogramm](https://adoptopenjdk.net/index.html?variant=openjdk11&jvmVariant=hotspot) installiert werden.
