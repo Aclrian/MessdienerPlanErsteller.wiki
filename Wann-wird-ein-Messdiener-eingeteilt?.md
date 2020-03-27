@@ -1,1 +1,4 @@
 Ein Messdiener kann zu einer Messe, wenn die die Anzahl, wie oft dieser im Monat eingeteilt ist, kleiner als die maximale Anzahl ist, dieser am vorherigen und nächsten Tag nicht eingeteilt ist und nicht über den Ferienplan ausgeteilt wurde.
+Sollte die Frage auftreten, dass es zu wenige Messdiener für eine Messe git, so kann zwanghaft eingeteilt werden:
+Das bedeutet, dass als Erstes, die Messdiener eingeteilt werden, die zu der Standartmesse können. Gibt es immer nocht zu wenige Messdiener, so wird die Frage gestellt, ob Messdiener, die an dem Tag können, aber nicht unbedingt die Standardmesse der Messe bevorzugen eingeteilt werden sollen. 
+Hat die Messe keine StandardMesse (beim Anzeigen der Messe steht 'Sonstiges'), so gibt es die Frage
