@@ -5,4 +5,4 @@ Es wird zwischen 2 Arten der Anzahl unterschieden
 * Die Anzahl nach Eintrittsjahr gibt, an wie häufig Messdiener des jeweiligen Jahrgangs generell eingeteilt werden.
 Dabei ist zu beachten, dass jedes Jahr ein Messdiener in die nächst-höhere Gruppe kommt. So wird es möglich neuere Messdiener häufiger einzuteilen, um ihnen die nötige Ehrfahrung zu geben.
 
-Wenn nun Messdiener in Messen eingeteilt werden, wird bei jedem Mal, wenn ein Messdiener eingeteilt wird, die Anzahl, wie oft dieser im Monat schon gedient hat, um 1 erhöht. Diese wird auf 0 gesetzt wenn der Monat endet.
+Wenn nun Messdiener in Messen eingeteilt werden, wird bei jedem Mal, wenn ein Messdiener eingeteilt wird, die Anzahl, wie oft dieser im Monat schon gedient hat, um 1 erhöht. Diese wird auf 0 gesetzt, wenn der Monat endet.
