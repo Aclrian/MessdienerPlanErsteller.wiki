@@ -5,4 +5,4 @@ Stattdessen kann u.a. mit [openJDK-Installationsprogramm](https://adoptopenjdk.n
 * Linux (Debian/Ubuntu)
 
 Es sollte ausreichen openjdk-11 zu installieren und die Java-Version in der $PATH System-Variable anzupassen.
-Debian: `sudo apt-get install openjdk-11-jdk sudo apt-get install openjfx` 
+Debian: `sudo apt-get install openjdk-11-jdk openjfx` 
