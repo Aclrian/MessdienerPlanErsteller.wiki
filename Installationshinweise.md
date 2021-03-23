@@ -6,3 +6,6 @@ Stattdessen kann u.a. mit [openJDK-Installationsprogramm](https://adoptopenjdk.n
 
 Es sollte ausreichen openjdk-11 zu installieren und die Java-Version in der $PATH System-Variable anzupassen.
 Debian: `sudo apt-get install openjdk-11-jdk openjfx` 
+
+* aktueller Hinweis
+AdoptOpenJDK wird aktuell in die Eclipse Foundation integriert. [Sollte der obere Link nicht mehr funktionieren.](https://adoptium.net/?variant=openjdk11&jvmVariant=hotspot)
