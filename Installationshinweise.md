@@ -1,7 +1,8 @@
-### Seit Java 11 gibt es leider keinen direkten Installationsassistenten für Java(FX) mehr:
+### Java(FX)-Installation:
 * Windows und macOS
 
-Stattdessen kann u.a. mit [openJDK-Installationsprogramm](https://adoptium.net/?variant=openjdk11) installiert werden. Die Optionen OPENJDK 11 und HotSpot sollten schon ausgewählt sein, so dass nur noch auf 'Latest release' geklickt werden muss, um dieses zu installieren.
+Es wird [Eclipse Temirin](https://adoptium.net/?variant=openjdk11) installiert werden. Die Java-Version 11 wird empfohlen.
+
 * Linux (Debian/Ubuntu)
 
 Es sollte ausreichen openjdk-11 zu installieren und die Java-Version in der $PATH System-Variable anzupassen.
